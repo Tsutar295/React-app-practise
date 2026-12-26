@@ -1,6 +1,6 @@
-# React Sample Project
+# React-app-practise
 
-A minimal React sample project scaffolded with Vite.
+A React sample project scaffolded with Vite.
 
 ## Getting Started
 
