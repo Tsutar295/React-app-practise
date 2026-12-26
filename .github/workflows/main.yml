@@ -1,0 +1,15 @@
+name: "my first workflow"
+
+on: push
+
+jobs:
+ runs-on:"ubuntu-latest"
+  steps:
+    - name:"install"
+      use:actions/checkout@v4
+
+    - name:"installing node"
+      use:actions/setup-node@v4
+
+    - name:"install cli"
+      run: npm run ci
