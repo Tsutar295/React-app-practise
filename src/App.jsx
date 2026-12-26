@@ -34,7 +34,6 @@ function App() {
     <div className="app-container">
       <header className="store-header">
         <div>
-          <h1>React E-Commerce Store</h1>
           <p>Browse products, add to cart, and complete checkout in a single page app.</p>
         </div>
 

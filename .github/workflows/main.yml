@@ -14,4 +14,17 @@ jobs:
 
     - name: "install cli"
       run: npm ci
+
+  abc:
+    needs: [build]
+    runs-on: ubuntu-latest
+    steps:
+    - name: "install"
+      uses: actions/checkout@v4
+
+    - name: "installing node"
+      uses: actions/setup-node@v4
+
+    - name: "deploy"
+      run: npm run build
     
