@@ -47,6 +47,8 @@ function App() {
 
       <main className="page-layout">
         {page === "products" && (
+
+          
           <>
             <ProductList products={products} cart={cart} onAddToCart={handleAddToCart} />
             <CartSummary
