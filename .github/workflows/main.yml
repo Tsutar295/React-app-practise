@@ -1,6 +1,6 @@
 name: "my first workflow"
 
-on: push
+on: workflow_dispatch
 
 jobs:
   build:
@@ -14,3 +14,4 @@ jobs:
 
     - name: "install cli"
       run: npm ci
+    
