@@ -25,6 +25,9 @@ jobs:
     - name: "installing node"
       uses: actions/setup-node@v4
 
+    - name: "install cli"
+      run: npm ci
+
     - name: "deploy"
       run: npm run build
     
